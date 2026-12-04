@@ -2435,6 +2435,12 @@
     "x-scomm-en-hash": "1e8568a82c2620cef884138e4a4b4fb82b53137de485ac0242f5beaa097df455",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
+  "composeToFieldRequired": "Tambah penerima",
+  "@composeToFieldRequired": {
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "e9462ab876aced14e3599d1a98a83eca47d40156dd30457c72440d95e40b8d91",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
   "recipientTierVerified": "Disahkan",
   "@recipientTierVerified": {
     "x-scomm-source": "ai",
@@ -2848,12 +2854,6 @@
   "@sentriaNoCloudModelsHint": {
     "x-scomm-source": "ai",
     "x-scomm-en-hash": "067371f66b4ab2150b87c846ceb7621bd150dce5abd026a9be496055290011bd",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "sentriaNoCloudModelsTitle": "Pilih model",
-  "@sentriaNoCloudModelsTitle": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "78a7ab5e314ab1a5af28cc60698d364e076c6642a881df6b8ae74f7738491bc6",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
   "sentriaEnterModelId": "Masukkan ID model",
@@ -5239,17 +5239,6 @@
     "x-scomm-en-hash": "211d0bb8cf4f5b5202c2a9b7996e483898644aa24714b1e10edd80a54ba4b560",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
-  "imagesUnblockedFor": "Imej daripada {email} kini akan dimuatkan seperti biasa",
-  "@imagesUnblockedFor": {
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "e1c0aacda8119933ca143aad9673af5844443543df220cb6428a118dfbcd14d2",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
   "imagesBlockedFrom": "Imej daripada {email} disekat",
   "@imagesBlockedFrom": {
     "placeholders": {
@@ -5265,18 +5254,6 @@
   "@invalidEmailFormat": {
     "x-scomm-source": "ai",
     "x-scomm-en-hash": "c20ffba2f53079de57d6f9342833b9db936dd6ab43d80f39689b09dff147b5f6",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "imageBlockedSendersHeader": "Pengirim yang imejnya disekat",
-  "@imageBlockedSendersHeader": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "a361e6c857adffa3ea4018d49a6d3869f0539306f58ba47c25dda46b748c071d",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "imageBlockedSendersSubtitle": "Imej jauh daripada pengirim ini digantikan dengan pemegang tempat dalam semua e-mel.",
-  "@imageBlockedSendersSubtitle": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "7a1634206fd4a331e80710d1332df4dc48eea643364bffa2e41b7cf080f77e3a",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
   "noImageBlockedSendersYet": "Belum ada pengirim disekat.\\nGunakan + untuk menambah.",
@@ -6797,12 +6774,6 @@
   "@billingAddonsSection": {
     "x-scomm-source": "ai",
     "x-scomm-en-hash": "ccfc53fcbd494330a3afbd856579cb719eea870425321dcd1d04e24576d24ed7",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingExtend": "Lanjutkan",
-  "@billingExtend": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "496a37e3a10b9755e6e5172347aaa3f5cf40c505c700438a545d7f12e9ee0c1b",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
   "billingCouldNotLoadAddons": "Tidak dapat memuatkan alat tambah",
@@ -9622,12 +9593,6 @@
     "x-scomm-en-hash": "ac40f805264e149a9b7981fd05bc9191456b172e79a9c519c90d30a9d1b988d9",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
-  "ollamaCommandCopied": "Arahan disalin ke papan keratan",
-  "@ollamaCommandCopied": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "64b2e44cb8650f44994e98fb8a1fa29df5940d628445a54bef468e7005ca47ce",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
   "cryptoImportKey": "Import ke dalam peti besi",
   "@cryptoImportKey": {
     "x-scomm-source": "ai",
@@ -9875,66 +9840,6 @@
   "@gotIt": {
     "x-scomm-source": "ai",
     "x-scomm-en-hash": "5ad3dbd1242a4cea217e8b68a9fd2c8187f2c337258279193f6d9a31a9f1a69c",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipE2eeTooltip": "Penyulitan hujung ke hujung",
-  "@educationTipE2eeTooltip": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "1b3f0f02f289a321882cdf86d673375af44ad09d012f179758e83ed86adca1f6",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipE2eeTitle": "Apakah penyulitan hujung ke hujung?",
-  "@educationTipE2eeTitle": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "d7449a04524abe33e8fd84389ff203603a1bcc4f3cb3a77fde131a9a2d8c9e59",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipE2eeBody": "E-mel biasa di Gmail, Microsoft atau IMAP disimpan oleh penyedia anda dalam bentuk yang boleh dibaca oleh mereka. Penyulitan hujung ke hujung (E2EE) dalam Scomm.AI ialah OpenPGP atau S/MIME: hanya orang yang mempunyai kunci sepadan boleh membaca mesej.\\n\\nUntuk menyediakannya, buka Tetapan → Keselamatan → Urus kunci. Cipta atau import kunci, kemudian sulitkan semasa mengarang. Penerima memerlukan kunci awam anda, dan anda memerlukan kunci awam mereka. Mel harian dalam Peti Masuk bukan E2EE melainkan anda menyulitkannya.",
-  "@educationTipE2eeBody": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "365df1caa2574a4200d08306ec80f6df8a58ba4a44720f70d6a7237f1277b6df",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipDiskEncryptionTooltip": "Penyulitan cakera setempat",
-  "@educationTipDiskEncryptionTooltip": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "e59aab0b6f6eb73304ee96c37665545ef793080bf3286931fc0da7a0943c27e2",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipDiskEncryptionTitle": "Apakah penyulitan cakera setempat?",
-  "@educationTipDiskEncryptionTitle": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "45d0a900b7ecedaf30e7284e2069d881990c93e9f99a88a6795effb2fe055d1f",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipDiskEncryptionBody": "Pilihan ini menyulitkan pangkalan data peti mel setempat Scomm.AI pada peranti ini (metadata dan indeks carian). Ia tidak menyulitkan mel yang disimpan di Google, Microsoft atau pelayan IMAP anda.\\n\\nKami mengesyorkan anda membiarkannya dimatikan. Penyulitan menjadikan pembukaan dan carian mel lebih perlahan. Penyulitan cakera sistem pengendalian anda (BitLocker, FileVault, LUKS atau penyulitan peranti) sudah melindungi fail apabila peranti dikunci.\\n\\nJika anda masih mahukannya: Tetapan → Penyulitan Cakera.",
-  "@educationTipDiskEncryptionBody": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "14fed764f85d7dfb67c518ea107e25e462f6f08d565d59b835189fbe64284a0a",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipLocalFirstTooltip": "Mel utamakan setempat",
-  "@educationTipLocalFirstTooltip": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "f9f9c29c6d329accbc84ae0d67a79b048e53ae80288677ce7b2f8ae178ce9f44",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipLocalFirstTitle": "Apakah maksud utamakan setempat?",
-  "@educationTipLocalFirstTitle": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "8bee98367c418abc1d916d5c6642df7b938741f14f24f91eba197c6aede15d8e",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipLocalFirstBody": "Scomm.AI ialah klien e-mel setempat, bukan hos mel web. Selepas penyegerakan, mesej disimpan pada peranti ini supaya anda boleh membacanya di luar talian. Tiada peti masuk awan Scomm.AI yang menyimpan mel anda.\\n\\nPenyedia anda masih memegang akaun dan mesej yang mereka terima. Scomm.AI berhubung dengan mereka dari peranti anda; token peti mel kekal pada mesin ini, bukan pada pelayan pengendali Scomm.\\n\\nUtamakan setempat merujuk kepada tempat aplikasi menyimpan salinannya. Ia tidak sama dengan E2EE, yang menyulitkan mesej supaya penyedia tidak dapat membacanya.",
-  "@educationTipLocalFirstBody": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "cd180f1186422d58f838158590495e6f8eaa7ff181404844282eaf127e2f31e4",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "educationTipOpenSecuritySettings": "Buka tetapan Keselamatan",
-  "@educationTipOpenSecuritySettings": {
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "685d784252c10801fb00d5d0b02e1e0761332454cb6f9d6946e8a101d7c1ac3a",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
   "updateAvailable": "Kemas kini",
@@ -19154,185 +19059,6 @@
     "x-scomm-en-hash": "e1829c12eeb73cd5ff1fe7afadcfed965ef7cf5ec0166e22c398f0dfd7d45ca5",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
-  "dashboardRunnerNotRunningTitle": "Perkhidmatan penyambung tidak berjalan",
-  "@dashboardRunnerNotRunningTitle": {
-    "description": "Title of the dialog shown when the scomm_runner connector is not running.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "d96186fefa795ebfff6a755228fa202a9d8b01cece19ec5bf39a818dd59bd981",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "dashboardRunnerNotRunningBody": "Untuk menyambungkan peranti anda, sila mulakan scomm_runner.",
-  "@dashboardRunnerNotRunningBody": {
-    "description": "Body of the connector-not-running dialog. scomm_runner is a program name.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "2c7054b9613e1e76acabdc0dd66f9436ec8fdc17ab7c78450d5b0713887a57b1",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "dashboardRunnerOpenAndRetry": "Jika anda sudah memilikinya, bukanya dan cuba lagi.",
-  "@dashboardRunnerOpenAndRetry": {
-    "description": "Connector-not-running dialog: tip for users who have scomm_runner installed.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "0d6499268158c993c36c81215f4612f2f7d5d05bd6ccfdd2e08103ec2708e9fd",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "dashboardRunnerDownloadFirst": "Jika belum dipasang, muat turunnya terlebih dahulu.",
-  "@dashboardRunnerDownloadFirst": {
-    "description": "Connector-not-running dialog: tip for users who do not have scomm_runner.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "648aa78c68e882d3c1c39836c78d018c56b1724ce969a5a0164dcca2aa40dad1",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonStatusTrialDaysLeft": "{days, plural, =1{Percubaan · tinggal 1 hari} other{Percubaan · tinggal {days} hari}}",
-  "@billingAddonStatusTrialDaysLeft": {
-    "description": "Add-on status label in billing: on trial with days remaining.",
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "eac4e6a8dd4e7ed26ae48502e4ddd001f9c58a59b2dac893e31cb92714868c81",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonStatusTrial": "Percubaan",
-  "@billingAddonStatusTrial": {
-    "description": "Add-on status label in billing: on trial.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "98a66e9745c9cb5e5fdd92f61d20d803eee090f81fce7da85e5f2b55ef0da147",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonStatusTrialEnded": "Percubaan tamat",
-  "@billingAddonStatusTrialEnded": {
-    "description": "Add-on status label in billing: the trial has ended.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "ca3e2ae82ec1501a5758ad6303f5fbaba0f200bcd82c6fac2931c24263f4e133",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonStatusNotActivated": "Belum diaktifkan",
-  "@billingAddonStatusNotActivated": {
-    "description": "Add-on status label in billing: never started.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "e0b25e425b22788839562ab0e0c7fe18ab710418541655bde2b8fd0ea0113ba4",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonStatusGracePeriod": "Tempoh tangguh",
-  "@billingAddonStatusGracePeriod": {
-    "description": "Add-on status label in billing: in grace period after expiry.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "75e7a6fa5b867ee5e6ee21fd1052eba54529e071a42c2d4b3d560e179875c35a",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonStatusUnavailable": "Tidak tersedia",
-  "@billingAddonStatusUnavailable": {
-    "description": "Add-on status label in billing: status unknown.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "ca184496974204a0bd3fd4925e0540bc4b0df6fcc232994d29754272b7183812",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonTrialThrough": "Percubaan hingga {date}",
-  "@billingAddonTrialThrough": {
-    "description": "Add-on subtitle: trial runs until the date.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "b59e650b7905d61617af2443491a16dca66cc6158dd783f1a92d313a54e6be50",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonPaidThrough": "Dibayar hingga {date}",
-  "@billingAddonPaidThrough": {
-    "description": "Add-on subtitle: paid until the date.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "c89a889c82106e05bcbc297797c6cf79c286e86f9ac7ec66c0b2ef27d50ec67d",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonTrialThroughEndsToday": "Percubaan hingga {date} · Tamat hari ini",
-  "@billingAddonTrialThroughEndsToday": {
-    "description": "Add-on subtitle: trial runs until the date, which is today.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "024ffa5684a6f408494ac1dfe39a60fdcdf1b7176d129c06a73e1ef06eb90b7b",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonPaidThroughEndsToday": "Dibayar hingga {date} · Tamat hari ini",
-  "@billingAddonPaidThroughEndsToday": {
-    "description": "Add-on subtitle: paid until the date, which is today.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "be5546e42ee89a81d7816ef1c4c9a836474af25f8f1b364b64fa643a49a1c551",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonTrialThroughDaysLeft": "{days, plural, =1{Percubaan hingga {date} · tinggal 1 hari} other{Percubaan hingga {date} · tinggal {days} hari}}",
-  "@billingAddonTrialThroughDaysLeft": {
-    "description": "Add-on subtitle: trial end date and days remaining.",
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "date": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "e346bec16a345978b3b745262f18a63257e6b4356dd408daf479b184b5fd1b1b",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonPaidThroughDaysLeft": "{days, plural, =1{Dibayar hingga {date} · tinggal 1 hari} other{Dibayar hingga {date} · tinggal {days} hari}}",
-  "@billingAddonPaidThroughDaysLeft": {
-    "description": "Add-on subtitle: paid-through date and days remaining.",
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "date": {
-        "type": "String"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "7c482df1e5d6bbf03f39d982de3fcf02da47304c5fae25d947219e4b9c67b7c7",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonEndsToday": "Tamat hari ini",
-  "@billingAddonEndsToday": {
-    "description": "Add-on subtitle: access ends today.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "7a16bee7b5fbdba10e76afe8d18b36ed79bf4ff3dbe75f925168234b323ca9f1",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonDaysLeft": "{days, plural, =1{Tinggal 1 hari} other{Tinggal {days} hari}}",
-  "@billingAddonDaysLeft": {
-    "description": "Add-on subtitle: days of access remaining.",
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    },
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "bd910d790670c4d3dfcbf65a0758bb20f9a6b428e067bf416d2d7f9faf3ae225",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "billingAddonTrialActive": "Percubaan aktif",
-  "@billingAddonTrialActive": {
-    "description": "Add-on subtitle when a trial is running and the add-on has no description.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "68a0102e12fb5a4afa164dbd0822712c8624c84e72314df92257ca0fb0256924",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
   "billingTimeJustNow": "Sebentar tadi",
   "@billingTimeJustNow": {
     "description": "Relative time in the billing license 'updated' line.",
@@ -20996,20 +20722,6 @@
     "x-scomm-en-hash": "14e28225511a9b596baa8be709f91d55ed6f6ef1d3624e914234e49756d9b25d",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   },
-  "mailboxResumeIndexing": "Sambung pengindeksan",
-  "@mailboxResumeIndexing": {
-    "description": "Tooltip on the search indexing banner button while indexing is paused.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "6550190f4720b23cece8313468714657d199bad00337d033efd18a810f60b31c",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
-  "mailboxPauseIndexing": "Jeda pengindeksan",
-  "@mailboxPauseIndexing": {
-    "description": "Tooltip on the search indexing banner button while indexing runs.",
-    "x-scomm-source": "ai",
-    "x-scomm-en-hash": "90cbaf7647ebffb8bd32819f155cbc0bf0643f3dbd08a0eac9bb16fac257492f",
-    "x-scomm-model": "claude-haiku-4-5-20251001"
-  },
   "mailboxSyncProgressDetail": "Kemajuan penyegerakan peti mel: {synced} daripada {total} disenaraikan, {bodies} kandungan dimuat turun",
   "@mailboxSyncProgressDetail": {
     "description": "Screen-reader label of the mailbox sync progress bar.",
@@ -21882,6 +21594,166 @@
     "description": "Notice/tooltip on an SVG image from an email whose scripts or other active content were removed for safety.",
     "x-scomm-source": "ai",
     "x-scomm-en-hash": "69ce5819fb859050ab3f991dace04585447958f81fbcaa669594b468d8f1eca7",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "copyAllAction": "Salin semua",
+  "@copyAllAction": {
+    "description": "Button that copies every row of a details table (e.g. a key's technical details) as 'Label: value' lines. Turns into 'Copied' for a moment after a click.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "96e3f09a5f1676285121e60625065bd7d9b3e021b8a9643fe1dcc6f653d10ebe",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "copyFailedToast": "Tidak dapat menyalin ke papan klip.",
+  "@copyFailedToast": {
+    "description": "Short error toast when the system clipboard refuses a copy.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "fae4024bf63f3a99bedd901fa0af501f56c5069b329c94122b65053bee327016",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "toastCopyFailed": "Tidak dapat menyalin ke papan klip.",
+  "@toastCopyFailed": {
+    "description": "Short error toast when the system clipboard refused a copy.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "fdde0846e69283328111b5ed87660210738aabfd0951d40e1bdaf1c6c27af5c7",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "logsNothingToSave": "Tiada log untuk disimpan dalam kategori ini.",
+  "@logsNothingToSave": {
+    "description": "Toast in App logs when Save is used on an empty tab.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "32cc1021efa2ab748ddcb5eef73a48d88f6aee7ad430666109f6b1e16e372771",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "logsSaveFailed": "Tidak dapat menyimpan log.",
+  "@logsSaveFailed": {
+    "description": "Error toast in App logs when writing the log file failed.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "2c748519b21fa7e660cfbdb30616bf5388f93a1a20b634e81903f82e28114a7a",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "logsSaveDialogTitle": "Simpan log {label}",
+  "@logsSaveDialogTitle": {
+    "description": "Title of the system save-file dialog for exporting one App logs tab. label is the tab name (Diagnostics or Toasts).",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    },
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "88bb4e228bd5d0ddd1b0fe52498ae4c6fe0836e6f9611e129a0bba230d3fcd2f",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "diagnosticsLinuxWebViewTitle": "Linux WebView",
+  "@diagnosticsLinuxWebViewTitle": {
+    "description": "Section title in App logs > Diagnostics on Linux: status of the embedded web engine that shows emails.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "ae0e2b28988b8ccacf7c9653a2a1ca0788550085fdf079ef62d231a84bc280f9",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "diagnosticsLinuxWebViewRefresh": "Semak Linux WebView semula",
+  "@diagnosticsLinuxWebViewRefresh": {
+    "description": "Row that re-reads the Linux WebView status.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "9b6552c4bb9c2c64ff3fc196a219932326e7c15424ac469d24837bd9e951b01d",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "diagnosticsLinuxWebViewRefreshing": "Menyemak Linux WebView…",
+  "@diagnosticsLinuxWebViewRefreshing": {
+    "description": "Row label while the Linux WebView status is being re-read.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "56b0bb91c751814a67cb6caed7a51dc15e0c05ebc0cb657b0067a4d3ded8329d",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "diagnosticsLinuxWebViewRefreshDescription": "Membaca semula kesihatan enjin web dan laluan hos Flatpak.",
+  "@diagnosticsLinuxWebViewRefreshDescription": {
+    "description": "Description under the Linux WebView re-check row.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "2b749aca805f9de1fd5e3ad1d2dfc570c3ad56615e6ff8b475fdeeafda092b78",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "diagnosticsLinuxWebViewCopy": "Salin status Linux WebView",
+  "@diagnosticsLinuxWebViewCopy": {
+    "description": "Row that copies the whole Linux WebView status report.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "e049a66cc49de44739d070e6fdeb09d9888da33ad6c04b27c1c01f646d4d28f9",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "diagnosticsLinuxWebViewCopyDescription": "Sertakannya semasa melaporkan paparan e-mel kosong.",
+  "@diagnosticsLinuxWebViewCopyDescription": {
+    "description": "Description under the copy-Linux-WebView-status row.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "a4d038417bb9844e1f514e824cd8d21c5134478fb79ed78eea00f09ae5a51e65",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "agentBridgeApproveCliNote": "{clientName} ialah ejen AI. Ia mungkin menghantar apa yang dibacanya di sini keluar dari komputer ini, contohnya kepada syarikat yang mengendalikan model AInya.",
+  "@agentBridgeApproveCliNote": {
+    "description": "Extra paragraph in the approval dialog when a new AI agent asks for access through the scomm_cli command-line bridge. Warns that the agent may pass mail it reads to another computer or service.",
+    "placeholders": {
+      "clientName": {
+        "type": "String",
+        "example": "Grok Bot"
+      }
+    },
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "3789fc6ef21dd39774339d3baee6ff17ae1e67fc17e4a251087c16019c8e3567",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "agentBridgeApproveTargetKey": "Setiap peristiwa juga menghantar kunci kebenaran kepada {host}.",
+  "@agentBridgeApproveTargetKey": {
+    "description": "Extra line in the dialog that approves a webhook target, shown when the subscription sends a Bearer key. host is the webhook host name.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "api.example.com"
+      }
+    },
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "b878b5845aff7ec1cdbbdb1b449b6ddf8ebb6c69c4e23ba1a97d6e276b9c949f",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "agentBridgeApproveTargetMessageId": "Setiap peristiwa juga menyertakan Message-ID mesej, yang boleh digunakan oleh perkhidmatan lain untuk mengenal pasti e-mel ini.",
+  "@agentBridgeApproveTargetMessageId": {
+    "description": "Extra line in the dialog that approves a webhook target, shown when the subscription asks for the email's Message-ID header in each event.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "51f2f82cb4296fce0fac6cd40064a326c3018d746e3ee24b52b239a4f767fd9d",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "cryptoBackupNewerVersion": "Sandaran ini dibuat oleh versi Scomm yang lebih baharu. Kemas kini Scomm, kemudian importnya.",
+  "@cryptoBackupNewerVersion": {
+    "description": "Error when an offline vault backup file uses a newer format version than this app can read.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "24f6c7cf4d935866edde5d258b08cb7a9dbe4ea63707caacb98b4af48424af8d",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "cryptoBackupForOtherMailbox": "Sandaran ini untuk {backupEmail}. Anda log masuk sebagai {email}.",
+  "@cryptoBackupForOtherMailbox": {
+    "description": "Error when the user imports an offline vault backup that belongs to another mailbox.",
+    "placeholders": {
+      "backupEmail": {
+        "type": "String",
+        "example": "alice@example.com"
+      },
+      "email": {
+        "type": "String",
+        "example": "bob@example.com"
+      }
+    },
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "f9b3fd5f6db0cbf0ce3bddf56821cb141e3e1e1154d0fb2e24cffb39514d79c2",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "cryptoBackupIsKeyFile": "Ini fail kunci, bukan sandaran peti besi. Importnya dengan Import ke peti besi.",
+  "@cryptoBackupIsKeyFile": {
+    "description": "Error when the user picks a key package file in the offline vault backup import. 'Import into vault' is the key import action's label.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "0517de84e1914b2a992fd074574102ac8d87ba8c6e089c5523feeaf60c6f00f5",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
+  "cryptoBackupImportedKeysNotLoaded": "Sandaran diimport. Sesetengah kunci belum dapat dimuatkan; buka semula Kunci.",
+  "@cryptoBackupImportedKeysNotLoaded": {
+    "description": "Warning after an offline vault backup was written to the vault but loading its keys into the key list failed.",
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "13b237fa24b466a0f496a97602bb5c2c43a02b96ecf9f46a552de420d4b0689c",
     "x-scomm-model": "claude-haiku-4-5-20251001"
   }
 }
