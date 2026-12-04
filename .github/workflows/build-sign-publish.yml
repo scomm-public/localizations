@@ -98,11 +98,12 @@ jobs:
           # app repos, set secret SECMAIL_READ_TOKEN on this repository.
           token: ${{ secrets.SECMAIL_READ_TOKEN || github.token }}
 
-      # Pin must match secMail CI (Dart >=3.13); floating stable lags the app SDK.
+      # Use the Flutter version the checked-out app pins (same as secMail CI),
+      # so app SDK bumps never break pack builds here.
       - uses: fl-start/flutter-action@v2
         with:
-          channel: beta
-          flutter-version: '3.47.0-0.4.pre'
+          channel: stable
+          flutter-version-file: app/.fvmrc
           cache: true
 
       - name: Prepare merged ARB catalog
