@@ -49,7 +49,7 @@ See [docs/PACK_FORMAT.md](docs/PACK_FORMAT.md).
 
 | Concern | Repository |
 |---------|------------|
-| App binary, English template, bootstrap ARBs, runtime loader | Application repo (e.g. `scomm-ai/secMail0`) |
+| App binary, English template, bootstrap ARBs, runtime loader | Application repo; CI and pack builds use `advcomm-DevOps/secMail` |
 | Full-catalog ARBs, AI translate, human locks, pack publish | **This repo** |
 
 English remains bundled in the application. Non-English full catalogs are

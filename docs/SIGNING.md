@@ -49,10 +49,14 @@ Repository: [scomm-public/localizations](https://github.com/scomm-public/localiz
 | Secret | Value |
 |--------|--------|
 | `L10N_SIGNING_PRIVATE_KEY_L10N_K1` | Full PEM of `l10n-k1-private.pem` (including `BEGIN`/`END` lines) |
-| `SECMAIL_READ_TOKEN` | PAT or GitHub App token with **read** access to the application repo (used to checkout ARBs during CI) |
+| `SECMAIL_READ_TOKEN` | Fine-grained PAT (resource owner **advcomm-DevOps**, repository **secMail** only, **Contents: Read-only**) or a GitHub App token with the same access. Used to check out the app's ARBs and build tools on every trigger. |
 
-The application repo uses `LOCALIZATIONS_PUBLISH_TOKEN` to dispatch the
-**Build, sign, and publish language packs** workflow on release tags.
+The application's CI host, `advcomm-DevOps/secMail`, holds
+`LOCALIZATIONS_PUBLISH_TOKEN` (fine-grained PAT, resource owner
+**scomm-public**, repository **localizations** only, **Contents: Read and
+write**). `.github/workflows/l10n-sync.yml` there uses it to send the
+`publish-language-packs` repository dispatch when app ARBs change on
+`main` or `staging`.
 
 Secret names follow `L10N_SIGNING_PRIVATE_KEY_<KEY_ID>` where `<KEY_ID>` is the
 key id uppercased with dashes replaced by underscores (`l10n-k1` → `L10N_K1`).

@@ -75,14 +75,15 @@ your PC, then commit/push `catalog/` — see [CATALOG_AUTHORING.md](CATALOG_AUTH
 Workflow **Build, sign, and publish language packs**
 (`.github/workflows/build-sign-publish.yml`) on this repo:
 
-1. Checks out the application repository
+1. Checks out the application repository (`advcomm-DevOps/secMail`, where heavy CI runs)
 2. Builds pack directories + `languages.json` (`--skip-zip`)
 3. Signs each manifest with Ed25519 (`tools/sign_language_packs.sh`)
 4. Zips signed packs and refreshes zip SHA-256 entries (`tools/package_language_packs.sh`)
 5. Publishes a GitHub Release
 
 Required secrets: `L10N_SIGNING_PRIVATE_KEY_L10N_K1`, and `SECMAIL_READ_TOKEN`
-for private app repos. No AI API secret is stored in GitHub.
+with read access to `advcomm-DevOps/secMail` (see [SIGNING.md](SIGNING.md)).
+No AI API secret is stored in GitHub.
 
 ## Security baseline
 

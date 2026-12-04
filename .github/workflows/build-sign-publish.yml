@@ -24,7 +24,7 @@ on:
       app_repo:
         description: 'Application repository (owner/name)'
         required: true
-        default: 'scomm-ai/secMail0'
+        default: 'advcomm-DevOps/secMail'
       app_ref:
         description: 'Git ref in app repo (tag, branch, or SHA)'
         required: true
@@ -54,7 +54,7 @@ jobs:
     env:
       RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.event_name == 'repository_dispatch' && github.event.client_payload.tag || 'l10n-latest' }}
       SIGNING_KEY_ID: ${{ github.event_name == 'workflow_dispatch' && inputs.signing_key_id || github.event_name == 'repository_dispatch' && github.event.client_payload.signing_key_id || 'l10n-k1' }}
-      APP_REPO: ${{ github.event_name == 'workflow_dispatch' && inputs.app_repo || github.event_name == 'repository_dispatch' && github.event.client_payload.app_repo || 'scomm-ai/secMail0' }}
+      APP_REPO: ${{ github.event_name == 'workflow_dispatch' && inputs.app_repo || github.event_name == 'repository_dispatch' && github.event.client_payload.app_repo || 'advcomm-DevOps/secMail' }}
       APP_REF: ${{ github.event_name == 'workflow_dispatch' && inputs.app_ref || github.event_name == 'repository_dispatch' && github.event.client_payload.app_ref || 'main' }}
       INPUT_LOCALES: ${{ github.event_name == 'workflow_dispatch' && inputs.locales || github.event_name == 'repository_dispatch' && github.event.client_payload.locales || '' }}
     steps:
@@ -94,8 +94,9 @@ jobs:
           repository: ${{ env.APP_REPO }}
           ref: ${{ env.APP_REF }}
           path: app
-          # Public app repos (e.g. scomm-ai/secMail0) need no token. For private
-          # app repos, set secret SECMAIL_READ_TOKEN on this repository.
+          # Heavy CI runs on advcomm-DevOps/secMail (private), so every trigger
+          # checks it out. SECMAIL_READ_TOKEN on this repo must have
+          # Contents: read on advcomm-DevOps/secMail (see docs/SIGNING.md).
           token: ${{ secrets.SECMAIL_READ_TOKEN || github.token }}
 
       # Use the Flutter version the checked-out app pins (same as secMail CI),
