@@ -14974,6 +14974,12 @@
     "x-scomm-en-hash": "60d148a500aec8195dff033bc97d093b9df7c594c871e19206bec539fae34013",
     "x-scomm-model": "claude-opus-5-5"
   },
+  "composeFormatUrlHint": "https://",
+  "@composeFormatUrlHint": {
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "66dfeeedabf1f022d223bd6b9f464d1ca241d6da54ab7ade5b2c7758b4e08fa8",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
+  },
   "cryptoReenterPassphrase": "পাসফ্রেজ আবার লিখুন",
   "@cryptoReenterPassphrase": {
     "x-scomm-source": "ai",
@@ -14985,6 +14991,12 @@
     "x-scomm-source": "ai",
     "x-scomm-en-hash": "e7a241debad56609ee660a5d2ef258a1aceb7357ff210ac66d7280b3add02a9a",
     "x-scomm-model": "claude-opus-5-5"
+  },
+  "composeLinkUrlHint": "https://example.com",
+  "@composeLinkUrlHint": {
+    "x-scomm-source": "ai",
+    "x-scomm-en-hash": "100680ad546ce6a577f42f52df33b4cfdca756859e664b8d7de329b150d09ce9",
+    "x-scomm-model": "claude-haiku-4-5-20251001"
   },
   "composeLinkAddTitle": "লিংক যোগ করুন",
   "@composeLinkAddTitle": {
